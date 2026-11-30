@@ -87,8 +87,6 @@ int main()
     printf("Digite a mana do personagem:");
     scanf("%d", &heroi.mana);
 
-    float multiplicadorDano = 1.5;
-
     mostrarFicha(heroi);
 
     int poderTotal = heroi.forca + heroi.mana;
@@ -181,8 +179,6 @@ int main()
     printf("Total de turnos: %d\n", turno);
     printf("Vida final do herói: %d | Vida final do inimigo: %d\n", heroi.vida, inimigo.vida);
 
-
-   int mochila[TAM_MOCHILA] = {POCAO, CHAVE};
     mostrarMochila(heroi.mochila);
 
     char mapa[LINHAS][COLUNAS] = {
