@@ -15,7 +15,7 @@ export const ALUNOS = [
   },
   { 
     nome: 'João Felipe Aleixo de Melo', 
-    funcao: 'Estruturação e organização do repositório GitHub, documentação técnica e controle de versão,', 
+    funcao: 'Estruturação e organização do repositório GitHub, documentação técnica e controle de versão', 
     linkedin: 'https://www.linkedin.com/in/jo%C3%A3o-felipe-3a582b333/', 
     github: 'https://github.com/jooaaao35' 
   },
